@@ -1,0 +1,69 @@
+# Electron
+dist/
+dist-electron/
+out/
+
+# Node
+node_modules/
+npm-debug.log
+npm-error.log
+yarn-error.log
+.pnpm-store/
+
+# Build
+build/
+target/
+*.exe
+*.dmg
+*.deb
+*.AppImage
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDE & Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+*.sublime-workspace
+
+# TypeScript
+*.tsbuildinfo
+dist-types/
+
+# Testing
+coverage/
+.nyc_output/
+
+# OS
+Thumbs.db
+.DS_Store
+*.exe
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+logs/
+*.log
+
+# Temp
+tmp/
+temp/
+.cache/
+
+# Package managers
+pnpm-lock.yaml
+yarn.lock
+package-lock.json
